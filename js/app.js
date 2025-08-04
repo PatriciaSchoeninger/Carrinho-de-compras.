@@ -13,7 +13,7 @@ const mapaImagens = {
   "Fofin": "Fofin.png"
 };
 
-// tempo proporcional ao "preço"
+
 const mapaTempos = {
   "Molhadin": 30,
   "Porfavorzin": 35,
@@ -114,4 +114,5 @@ function recusarAudio() {
   mensagemFinal.innerHTML = `
     <p style="color: #aa0000; font-weight: bold;">😾 Você negou o pagamento.<br>Os memes retornaram ao abrigo.</p>
   `;
+
 }
